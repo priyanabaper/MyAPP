@@ -1,7 +1,7 @@
 streamlit>=1.30.0
 plotly>=5.18.0
 pandas>=2.1.0
-numpy>=1.26.0
+numpy>=1.26.0,<2.0.0
 yfinance>=0.2.36
 pandas_ta>=0.3.14b
 kiteconnect>=5.0.0
