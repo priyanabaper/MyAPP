@@ -1,0 +1,27 @@
+brokers:
+  kite:
+    redirect_url: "http://localhost:8501"
+  fyers:
+    redirect_url: "http://localhost:8501"
+
+screener:
+  pivot_proximity_pct: 0.5
+  min_circuit_days: 2
+  lookback_days: 20
+
+fundamentals:
+  max_pe_ratio: 40
+  min_roe: 15
+  max_debt_equity: 1.0
+  min_revenue_growth: 10
+  min_promoter_holding: 50
+
+news:
+  feeds:
+    - name: "Google News India Markets"
+      url: "https://news.google.com/rss/search?q=indian+stock+market&hl=en-IN&gl=IN"
+    - name: "MoneyControl Market News"
+      url: "https://www.moneycontrol.com/rss/MCtopnews.xml"
+    - name: "Economic Times Markets"
+      url: "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"
+  max_articles: 50
